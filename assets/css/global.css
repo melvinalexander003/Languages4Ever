@@ -1,0 +1,158 @@
+html {
+    scroll-behavior: smooth;
+}
+
+html.l4e-scroll-lock {
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', sans-serif;
+}
+
+section[id] {
+    scroll-margin-top: 144px;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0c4a6e 100%);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #38bdf8 0%, #34d399 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.l4e-logo-circle {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.sub-nav-fade-right {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent 100%);
+}
+
+.sub-nav-fade-left {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 34px);
+    mask-image: linear-gradient(to right, transparent 0%, #000 34px);
+}
+
+.sub-nav-fade-both {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 28px, #000 calc(100% - 28px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+
+.section-link {
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    background-color: transparent;
+}
+
+.section-link.is-active,
+.section-link.is-active:hover,
+.section-link.is-active:active {
+    background-color: #0265d2;
+    border-color: #0265d2;
+    color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgba(15, 23, 42, 0.08);
+}
+
+.l4e-footer-rights-justify {
+    text-align: justify;
+    text-align-last: justify;
+    text-justify: inter-word;
+}
+
+@media (min-width: 640px) {
+    .l4e-footer-rights-justify {
+        text-align: left;
+        text-align-last: auto;
+    }
+}
+
+details.faq-item[open] .faq-chevron {
+    transform: rotate(180deg);
+}
+
+dialog#info-modal::backdrop,
+dialog#cart-modal::backdrop,
+dialog.l4e-dialog::backdrop {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+dialog.l4e-dialog {
+    padding: 0;
+    border: none;
+    border-radius: 1.25rem;
+    background: transparent;
+    max-width: min(94vw, 48rem);
+    width: 100%;
+    max-height: 88vh;
+    overflow: visible;
+}
+
+dialog.l4e-dialog[open],
+dialog#cart-modal[open] {
+    animation: l4eDialogFadeIn 0.2s ease-out;
+}
+
+@keyframes l4eDialogFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.accordion-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.28s ease;
+}
+
+.accordion-item[data-open="true"] .accordion-panel {
+    grid-template-rows: 1fr;
+}
+
+.accordion-panel-inner {
+    overflow: hidden;
+}
+
+.accordion-chevron {
+    transition: transform 0.25s ease;
+}
+
+.accordion-item[data-open="true"] .accordion-chevron {
+    transform: rotate(180deg);
+}
+

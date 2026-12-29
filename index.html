@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L4E - Languages Academy</title>
+    <meta name="description" content="Learn English, French, and Spanish online with 100% live classes and L4EverApp.">
+    <link rel="canonical" href="https://www.languages4ever.com/">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Languages4Ever | Online Languages Academy">
+    <meta property="og:description" content="Learn English, French, and Spanish effectively with 100% live online classes and L4EverApp.">
+    <meta property="og:url" content="https://www.languages4ever.com/">
+    <meta property="og:image" content="https://www.languages4ever.com/assets/img/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.languages4ever.com/assets/img/og-cover.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="theme-color" content="#0f172a">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/site-config.js"></script>
+    <link rel="stylesheet" href="assets/css/global.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+    <div id="l4e-header"></div>
+
+    <main>
+        <section id="hero" class="relative gradient-bg text-white overflow-hidden py-20 lg:py-28">
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-500/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-10 right-10 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-8 xl:gap-12 items-center">
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-xs sm:text-sm font-medium text-emerald-300 mb-6">
+                            <span class="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span data-i18n="hero.badge">100% Online &amp; Live Classes</span>
+                        </div>
+
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight leading-tight mb-6" data-i18n-html="hero.title">
+                            Learn a language with <span class="gradient-text">structure, practice, and</span> real guidance
+                        </h1>
+
+                        <p class="text-slate-300 text-base sm:text-lg font-normal leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0" data-i18n="hero.subtitle">
+                            Master English, French, or Spanish online by combining 100% live sessions with university-degreed teachers and 24/7 interactive training in L4EverApp, with clear tracks from beginner to advanced and official certification prep.
+                        </p>
+
+                        <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 text-center lg:text-left">
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-bold font-display text-white" data-i18n="hero.pillar1Title">Flexibility</p>
+                                <p class="text-xs sm:text-sm text-slate-400" data-i18n="hero.pillar1Desc">Adaptable Schedules</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-bold font-display text-white" data-i18n="hero.pillar2Title">100%</p>
+                                <p class="text-xs sm:text-sm text-slate-400" data-i18n="hero.pillar2Desc">Practical &amp; Conversational</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-bold font-display text-white" data-i18n="hero.pillar3Title">Certificates</p>
+                                <p class="text-xs sm:text-sm text-slate-400" data-i18n="hero.pillar3Desc">Official Exam Prep</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 relative">
+                        <div class="glass-card rounded-3xl p-6 lg:p-6 xl:p-8 text-slate-900 shadow-2xl relative z-10 border border-white/40">
+                            <div class="flex items-center justify-between pb-6 border-b border-slate-200/60 mb-6">
+                                <div>
+                                    <h3 class="font-display font-bold text-xl text-slate-900" data-i18n="hero.cardTitle">Schools &amp; Platform</h3>
+                                    <p class="text-xs text-slate-500" data-i18n="hero.cardSubtitle">Options tailored to your goals</p>
+                                </div>
+                                <span class="p-3 bg-brand-50 text-brand-600 rounded-2xl">
+                                    <i class="fa-solid fa-graduation-cap text-xl"></i>
+                                </span>
+                            </div>
+
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="english.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                                        <img src="assets/img/logos/english-logo.webp" alt="English Academy" class="w-10 h-10 l4e-logo-circle bg-brand-100 flex-shrink-0 mt-0.5">
+                                        <div class="space-y-0.5 w-full min-w-0">
+                                            <h4 class="font-bold text-slate-800 text-sm flex items-center justify-between gap-2">
+                                                <span class="truncate" data-i18n="hero.englishName">English Academy</span>
+                                                <span class="text-xs font-bold text-brand-600 flex-shrink-0" data-i18n="hero.englishPrice">From $55/mo</span>
+                                            </h4>
+                                            <p class="text-xs text-slate-600" data-i18n="hero.englishDesc">CEFR A1–C1, Technical, Colloquial &amp; Professional · Includes L4EverApp</p>
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="french.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                                        <img src="assets/img/logos/french-logo.webp" alt="French Academy" class="w-10 h-10 l4e-logo-circle bg-indigo-100 flex-shrink-0 mt-0.5">
+                                        <div class="space-y-0.5 w-full min-w-0">
+                                            <h4 class="font-bold text-slate-800 text-sm flex items-center justify-between gap-2">
+                                                <span class="truncate" data-i18n="hero.frenchName">French Academy</span>
+                                                <span class="text-xs font-bold text-brand-600 flex-shrink-0" data-i18n="hero.frenchPrice">From $60/mo</span>
+                                            </h4>
+                                            <p class="text-xs text-slate-600" data-i18n="hero.frenchDesc">CEFR A1–C1, Technical, Colloquial &amp; Professional · Includes L4EverApp</p>
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="spanish.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                                        <img src="assets/img/logos/spanish-logo.webp" alt="Spanish Academy" class="w-10 h-10 l4e-logo-circle bg-amber-100 flex-shrink-0 mt-0.5">
+                                        <div class="space-y-0.5 w-full min-w-0">
+                                            <h4 class="font-bold text-slate-800 text-sm flex items-center justify-between gap-2">
+                                                <span class="truncate" data-i18n="hero.spanishName">Spanish Academy</span>
+                                                <span class="text-xs font-bold text-brand-600 flex-shrink-0" data-i18n="hero.spanishPrice">From $55/mo</span>
+                                            </h4>
+                                            <p class="text-xs text-slate-600" data-i18n="hero.spanishDesc">CEFR A1–C1, Technical, Colloquial &amp; Professional · Includes L4EverApp</p>
+                                        </div>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="/app/" data-l4e-app-link class="flex items-start gap-3 p-3 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+                                        <img src="assets/img/logos/logo.webp" alt="L4EverApp" class="w-10 h-10 l4e-logo-circle bg-brand-600 flex-shrink-0 mt-0.5">
+                                        <div class="space-y-0.5 w-full min-w-0">
+                                            <h4 class="font-bold text-white text-sm flex items-center justify-between gap-2">
+                                                <span class="truncate">L4EverApp</span>
+                                                <span class="text-xs font-bold text-emerald-300 flex-shrink-0" data-i18n="hero.appPrice">$19/mo or included</span>
+                                            </h4>
+                                            <p class="text-xs text-slate-300" data-i18n="hero.appDesc">24/7 interactive platform to train all 4 language skills</p>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <div class="mt-6 pt-4 border-t border-slate-200/60 text-center">
+                                <a href="test.html" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-xs sm:text-sm transition-all shadow-sm hover:shadow-md hover:scale-[1.02]">
+                                    <i class="fa-solid fa-gift text-emerald-600 text-base flex-shrink-0"></i>
+                                    <span data-i18n="hero.promoText">20% OFF Group Plan! Enroll with 2+ people + full access to L4EverApp</span>
+                                    <i class="fa-solid fa-arrow-right text-xs text-emerald-600 flex-shrink-0"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="live-classes" class="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-600">
+                        <i class="fa-solid fa-video"></i>
+                        <span data-i18n="live.badge">Live Classes</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 leading-tight" data-i18n="live.title">Real-time sessions organized into 4 specialized programs</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="live.subtitle">Whether you choose group sessions, private 1-on-1 classes, or flexible hourly tutoring, every language in Languages4Ever is structured into 4 clear programs so you study what you actually need.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <article class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-brand-100 text-brand-700 inline-flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-layer-group text-sm"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-slate-900" data-i18n="live.p1Title">Standard (CEFR A1–C1)</h3>
+                                <p class="text-[11px] font-semibold text-brand-600" data-i18n="live.p1Tag">Progressive foundation</p>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="live.p1Desc">Structured progression from beginner (A1) to advanced (C1) covering grammar, pronunciation, comprehension, and official certification prep (TOEFL, IELTS, DELF, DALF, DELE).</p>
+                    </article>
+
+                    <article class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 inline-flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-comments text-sm"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-slate-900" data-i18n="live.p2Title">Colloquial</h3>
+                                <p class="text-[11px] font-semibold text-emerald-600" data-i18n="live.p2Tag">Real-world fluency</p>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="live.p2Desc">Everyday expressions, idioms, natural speech speed, travel scenarios, and cultural nuances so you understand native speakers outside the textbook.</p>
+                    </article>
+
+                    <article class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 inline-flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-gears text-sm"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-slate-900" data-i18n="live.p3Title">Technical</h3>
+                                <p class="text-[11px] font-semibold text-amber-700" data-i18n="live.p3Tag">Industry-specific</p>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="live.p3Desc">Specialized terminology and operational role-plays for call centers, BPO, technology, customer support, and field-specific tasks.</p>
+                    </article>
+
+                    <article class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 inline-flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-briefcase text-sm"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display font-bold text-sm sm:text-base text-slate-900" data-i18n="live.p4Title">Professional</h3>
+                                <p class="text-[11px] font-semibold text-indigo-600" data-i18n="live.p4Tag">Career &amp; leadership</p>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="live.p4Desc">Job interviews, executive presentations, international meetings, formal emails, and persuasive communication for global careers.</p>
+                    </article>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1 text-xs">
+                    <div class="flex items-center gap-2.5 p-3 rounded-xl bg-brand-50/70 border border-brand-100">
+                        <i class="fa-solid fa-users text-brand-600"></i>
+                        <span class="font-semibold text-slate-800" data-i18n="live.modGroup">Live Group + L4EverApp</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-3 rounded-xl bg-brand-50/70 border border-brand-100">
+                        <i class="fa-solid fa-user-tie text-brand-600"></i>
+                        <span class="font-semibold text-slate-800" data-i18n="live.modPrivate">Private 1-on-1 + L4EverApp</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-3 rounded-xl bg-brand-50/70 border border-brand-100">
+                        <i class="fa-solid fa-clock text-brand-600"></i>
+                        <span class="font-semibold text-slate-800" data-i18n="live.modTutoring">Flexible Hourly Tutoring</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="app" class="py-10 sm:py-14 bg-slate-900 text-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-300">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span data-i18n="app.badge">L4EverApp</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight" data-i18n="app.title">Your interactive academy open 24/7</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed" data-i18n="app.subtitle">Practice at your own pace from your phone or computer. L4EverApp is included free with all live classes or available independently as an App-Only subscription.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1.5">
+                        <i class="fa-solid fa-route text-blue-400 text-lg"></i>
+                        <h3 class="font-display font-bold text-sm" data-i18n="app.f1Title">Guided Lessons</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed" data-i18n="app.f1Desc">Organized by language, program, specialty, and concise step-by-step modules.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1.5">
+                        <i class="fa-solid fa-headphones text-emerald-400 text-lg"></i>
+                        <h3 class="font-display font-bold text-sm" data-i18n="app.f2Title">4-Skill Practice Zone</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed" data-i18n="app.f2Desc">Dedicated drills for Listening, Speaking, Reading, and Writing with immediate feedback.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1.5">
+                        <i class="fa-solid fa-book-bookmark text-amber-400 text-lg"></i>
+                        <h3 class="font-display font-bold text-sm" data-i18n="app.f3Title">Smart Dictionary</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed" data-i18n="app.f3Desc">Instant lookup paired with your personal glossary to review vocabulary anytime.</p>
+                    </div>
+                </div>
+
+                <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-brand-700 to-brand-600 border border-blue-400/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div class="space-y-1">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-blue-100" data-i18n="app.planLabel">Flexible Access</p>
+                        <p class="font-display font-bold text-lg sm:text-xl" data-i18n="app.planPrice">Included with live classes · or $19 / month App-Only</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-2.5">
+                        <button type="button" id="home-add-app-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white text-brand-700 hover:bg-blue-50 font-bold text-xs sm:text-sm transition">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span data-i18n="app.addCartBtn">Add App Access ($19)</span>
+                        </button>
+                        <a href="/app/" data-l4e-app-link class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900/40 hover:bg-slate-900/60 border border-white/25 text-white font-bold text-xs sm:text-sm transition">
+                            <span data-i18n="app.goAppBtn">Go to L4EverApp</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hybrid" class="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-600">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                        <span data-i18n="hybrid.badge">30 / 70 Model</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 leading-tight" data-i18n="hybrid.title">How Live Classes and L4EverApp work together</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="hybrid.subtitle">Combine 3 weekly hours of live synchronous classes (two 1.5-hour sessions) with 7 asynchronous hours in L4EverApp (about 1 hour a day) to build consistency and spend live sessions actively speaking.</p>
+                </div>
+
+                <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-3">
+                    <div class="flex items-center justify-between gap-2 text-xs font-bold">
+                        <span class="text-brand-700" data-i18n="hybrid.barLive">30% Live Classes (3 sync hrs / week)</span>
+                        <span class="text-slate-700 text-right" data-i18n="hybrid.barApp">70% L4EverApp (7 async hrs / week)</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-slate-200 overflow-hidden flex">
+                        <div class="w-[30%] bg-brand-600 h-full"></div>
+                        <div class="w-[70%] bg-slate-800 h-full"></div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                    <div class="p-4 rounded-2xl border border-slate-200 bg-white space-y-1.5">
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-slate-900 text-white text-xs font-bold">1</span>
+                        <h3 class="font-display font-bold text-sm text-slate-900" data-i18n="hybrid.s1Title">Prepare in L4EverApp</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-i18n="hybrid.s1Desc">Spend about 1 hour a day on interactive lessons, vocabulary, and audio drills before your live session.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl border border-brand-200 bg-brand-50/40 space-y-1.5">
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-600 text-white text-xs font-bold">2</span>
+                        <h3 class="font-display font-bold text-sm text-slate-900" data-i18n="hybrid.s2Title">Apply it in live classes</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-i18n="hybrid.s2Desc">Use your 3 weekly synchronous hours (1.5 h per session) for real conversation, practice, and live teacher feedback.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl border border-slate-200 bg-white space-y-1.5">
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-emerald-600 text-white text-xs font-bold">3</span>
+                        <h3 class="font-display font-bold text-sm text-slate-900" data-i18n="hybrid.s3Title">Reinforce and Advance</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-i18n="hybrid.s3Desc">Save teacher feedback in your personal glossary and strengthen every skill in the L4EverApp practice zone.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="py-10 sm:py-12 bg-slate-50 border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-50 text-brand-700 text-[11px] font-bold">
+                                <i class="fa-solid fa-clipboard-check"></i>
+                                <span data-i18n="tools.testBadge">Free Diagnostic</span>
+                            </span>
+                            <h2 class="font-display font-extrabold text-xl text-slate-900" data-i18n="tools.testTitle">Placement Test</h2>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="tools.testDesc">Not sure where to start? Take our adaptive online placement test for English, French, or Spanish and get your estimated CEFR level and course recommendation in minutes.</p>
+                        </div>
+                        <a href="test.html" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm transition">
+                            <span data-i18n="tools.testCta">Take Placement Test</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between gap-4">
+                        <div class="space-y-2">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span data-i18n="tools.storeBadge">Academic Catalog</span>
+                            </span>
+                            <h2 class="font-display font-extrabold text-xl text-slate-900" data-i18n="tools.storeTitle">Academic Store</h2>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="tools.storeDesc">Explore practical study guides, official exam mock packs (TOEFL, IELTS, DELF, DELE), 1-on-1 tutoring packs, and combined bundles with instant online checkout.</p>
+                        </div>
+                        <a href="store.html" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition">
+                            <span data-i18n="tools.storeCta">Visit Academic Store</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="business" class="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="rounded-2xl bg-slate-900 text-white p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <div class="lg:col-span-5 space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300">
+                            <i class="fa-solid fa-building"></i>
+                            <span data-i18n="business.badge">LANGUAGES4EVER FOR BUSINESS</span>
+                        </span>
+                        <h2 class="font-display font-extrabold text-xl sm:text-2xl leading-tight" data-i18n="business.title">Corporate language training tailored to your team</h2>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="business.desc">Upskill your staff in English, French, or Spanish with diagnostic placement, role-specific curriculum, attendance tracking, and monthly progress reports.</p>
+                        <p class="text-xs text-slate-400 leading-relaxed" data-i18n="business.instructions">Complete your organization details below to send a corporate proposal request directly to our institutional email.</p>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="business-inquiry-form" class="p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/10 space-y-3.5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label for="business-company" class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="business.companyLabel">Company name</label>
+                                    <input id="business-company" name="company" type="text" required data-i18n-placeholder="business.companyPlaceholder" placeholder="e.g. Tech Solutions Inc." class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                </div>
+                                <div>
+                                    <label for="business-contact" class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="business.contactLabel">Contact person</label>
+                                    <input id="business-contact" name="contact" type="text" required data-i18n-placeholder="business.contactPlaceholder" placeholder="e.g. Carlos Mendoza" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label for="business-language" class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="business.langLabel">Language(s) of interest</label>
+                                    <select id="business-language" name="language" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                        <option value="" data-i18n="business.langSelect">Select a language</option>
+                                        <option value="English" data-i18n="business.langEnglish">English</option>
+                                        <option value="French" data-i18n="business.langFrench">French</option>
+                                        <option value="Spanish" data-i18n="business.langSpanish">Spanish</option>
+                                        <option value="Multiple" data-i18n="business.langMultiple">Multiple languages</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="business-team-size" class="block text-xs font-semibold text-slate-200 mb-1" data-i18n="business.teamSizeLabel">Team size</label>
+                                    <select id="business-team-size" name="teamSize" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                        <option value="" data-i18n="business.teamSizeSelect">Select a range</option>
+                                        <option value="2-5" data-i18n="business.teamSize1">2–5 people</option>
+                                        <option value="6-15" data-i18n="business.teamSize2">6–15 people</option>
+                                        <option value="16-30" data-i18n="business.teamSize3">16–30 people</option>
+                                        <option value="30+" data-i18n="business.teamSize4">30+ people</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <p id="business-form-feedback" class="hidden text-xs font-medium rounded-lg px-3 py-2"></p>
+
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-1">
+                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-xs sm:text-sm transition">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span data-i18n="business.submitBtn">Request Proposal via Email</span>
+                                </button>
+                                <span class="text-[11px] text-slate-300" data-i18n="business.emailNote">Sent to support@languages4ever.com</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="referrals" class="py-10 sm:py-12 bg-slate-50 border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+                <div class="space-y-1.5 max-w-2xl">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-600">
+                        <i class="fa-solid fa-gift"></i>
+                        <span data-i18n="referrals.badge">Referral Program</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl text-slate-900" data-i18n="referrals.title">Refer and earn rewards</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div class="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700 text-[11px] font-bold" data-i18n="referrals.activeTag">Active Students</span>
+                        <p class="font-display font-extrabold text-xl text-slate-900" data-i18n="referrals.activeReward">40% Total Tuition Discount</p>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="referrals.activeDesc">Receive 20% OFF your next monthly payment and another 20% OFF the following month for every referral who enrolls.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold" data-i18n="referrals.guestTag">Non-Students</span>
+                        <p class="font-display font-extrabold text-xl text-slate-900" data-i18n="referrals.guestReward">Earn $20 USD</p>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="referrals.guestDesc">Receive your first $10 USD when your referral pays their second monthly tuition and the remaining $10 USD when they pay their third month.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="careers" class="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <div class="lg:col-span-5 space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-600">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                            <span data-i18n="careers.badge">Academic Careers</span>
+                        </span>
+                        <h2 class="font-display font-extrabold text-2xl text-slate-900 leading-tight" data-i18n="careers.title">Join our teaching faculty</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed" data-i18n="careers.desc">We welcome qualified instructors in English, French, and Spanish who are committed to practical, student-centered online education.</p>
+                        <p class="text-xs text-slate-500 leading-relaxed" data-i18n="careers.instructions">Upload your curriculum vitae to your preferred cloud storage service (Google Drive, OneDrive, or Dropbox), enable viewing access, and share the link below for academic review.</p>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="teacher-application-form" class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3.5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label for="teacher-name" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="careers.nameLabel">Full name</label>
+                                    <input id="teacher-name" name="name" type="text" required data-i18n-placeholder="careers.namePlaceholder" placeholder="e.g. Elena Martínez" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                </div>
+                                <div>
+                                    <label for="teacher-language" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="careers.langLabel">Language(s) taught</label>
+                                    <select id="teacher-language" name="language" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                                        <option value="" data-i18n="careers.langSelect">Select a language</option>
+                                        <option value="English" data-i18n="careers.langEnglish">English</option>
+                                        <option value="French" data-i18n="careers.langFrench">French</option>
+                                        <option value="Spanish" data-i18n="careers.langSpanish">Spanish</option>
+                                        <option value="Multiple" data-i18n="careers.langMultiple">Multiple languages</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="teacher-cv-url" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="careers.cvLabel">Cloud CV link (HTTPS)</label>
+                                <input id="teacher-cv-url" name="cvUrl" type="url" required data-i18n-placeholder="careers.cvPlaceholder" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                            </div>
+
+                            <p id="teacher-form-feedback" class="hidden text-xs font-medium rounded-lg px-3 py-2"></p>
+
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-1">
+                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm transition">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span data-i18n="careers.submitBtn">Submit Application via Email</span>
+                                </button>
+                                <span class="text-[11px] text-slate-500" data-i18n="careers.emailNote">Sent to support@languages4ever.com</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-10 sm:py-12 bg-slate-50 border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+                <div class="space-y-1.5">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-600">
+                        <i class="fa-solid fa-star"></i>
+                        <span data-i18n="reviews.badge">Student Voices</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl text-slate-900" data-i18n="reviews.title">Community comments</h2>
+                </div>
+
+                <div id="home-reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-3.5"></div>
+
+                <form id="home-review-form" class="p-4 rounded-2xl bg-white border border-slate-200 space-y-3" novalidate>
+                    <p class="font-display font-bold text-sm text-slate-900" data-i18n="reviews.formTitle">Share your experience</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <input id="review-author" type="text" required data-i18n-placeholder="reviews.namePlaceholder" placeholder="First and last name" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <input id="review-student-code" type="text" required maxlength="9" autocomplete="off" data-i18n-placeholder="reviews.studentCodePlaceholder" placeholder="Student code (e.g. MM1230261)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm uppercase focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <select id="review-program" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                            <option value="en-standard" data-i18n="reviews.programs.en-standard">English - standard (CEFR)</option>
+                            <option value="en-colloquial" data-i18n="reviews.programs.en-colloquial">English - colloquial</option>
+                            <option value="en-technical" data-i18n="reviews.programs.en-technical">English - technical</option>
+                            <option value="en-professional" data-i18n="reviews.programs.en-professional">English - professional</option>
+                            <option value="en-tutoring" data-i18n="reviews.programs.en-tutoring">English - 1-on-1 tutoring</option>
+                            <option value="fr-standard" data-i18n="reviews.programs.fr-standard">French - standard (CEFR)</option>
+                            <option value="fr-colloquial" data-i18n="reviews.programs.fr-colloquial">French - colloquial</option>
+                            <option value="fr-technical" data-i18n="reviews.programs.fr-technical">French - technical</option>
+                            <option value="fr-professional" data-i18n="reviews.programs.fr-professional">French - professional</option>
+                            <option value="fr-tutoring" data-i18n="reviews.programs.fr-tutoring">French - 1-on-1 tutoring</option>
+                            <option value="es-standard" data-i18n="reviews.programs.es-standard">Spanish - standard (CEFR)</option>
+                            <option value="es-colloquial" data-i18n="reviews.programs.es-colloquial">Spanish - colloquial</option>
+                            <option value="es-technical" data-i18n="reviews.programs.es-technical">Spanish - technical</option>
+                            <option value="es-professional" data-i18n="reviews.programs.es-professional">Spanish - professional</option>
+                            <option value="es-tutoring" data-i18n="reviews.programs.es-tutoring">Spanish - 1-on-1 tutoring</option>
+                            <option value="l4everapp" data-i18n="reviews.programs.l4everapp">L4EverApp</option>
+                        </select>
+                    </div>
+                    <textarea id="review-text" rows="2" required data-i18n-placeholder="reviews.commentPlaceholder" placeholder="Tell us how your classes or L4EverApp experience is going..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                    <p class="text-[11px] sm:text-xs text-slate-500 leading-relaxed" data-i18n="reviews.policyNotice">All reviews are verified before publication. Any offensive or discriminatory comments will not be published and may result in disciplinary action, including suspension or expulsion from the academy.</p>
+                    <p id="review-feedback" class="hidden text-xs font-medium rounded-xl px-3 py-2 bg-red-50 border border-red-200 text-red-700"></p>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-end gap-3">
+                        <button type="submit" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition">
+                            <span data-i18n="reviews.submitBtn">Post Comment</span>
+                        </button>
+                    </div>
+                </form>
+
+                <div id="review-success-panel" class="hidden p-5 sm:p-6 rounded-2xl bg-white border border-emerald-200 text-center space-y-3">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                        <i class="fa-solid fa-circle-check text-2xl"></i>
+                    </div>
+                    <div class="space-y-1 max-w-md mx-auto">
+                        <p class="font-display font-bold text-base text-slate-900" data-i18n="reviews.successTitle">Thank you! Your comment has been sent</p>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="reviews.successDesc">Your comment has been received and is under review. Once your student code is verified, it will be published in our community.</p>
+                    </div>
+                    <div class="pt-1">
+                        <button id="review-write-another-btn" type="button" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition">
+                            <i class="fa-solid fa-pen"></i>
+                            <span data-i18n="reviews.writeAnotherBtn">Write another comment</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="w-full bg-white border-t border-slate-200">
+            <div data-l4e-accordion class="w-full"></div>
+        </section>
+    </main>
+
+    <div id="l4e-footer"></div>
+
+    <script>
+        window.L4E_PAGE = {
+            id: 'home',
+            logo: 'assets/img/logos/logo.webp',
+            subtitleKey: 'subtitles.home',
+            whatsappTextKey: 'whatsapp.homeMessage',
+            sections: [
+                { id: 'hero', labelKey: 'sections.overview', key: 'sections.overview' },
+                { id: 'live-classes', labelKey: 'sections.liveClasses', key: 'sections.liveClasses' },
+                { id: 'app', labelKey: 'sections.app', key: 'sections.app' },
+                { id: 'hybrid', labelKey: 'sections.hybrid', key: 'sections.hybrid' },
+                { id: 'tools', labelKey: 'sections.tools', key: 'sections.tools' },
+                { id: 'business', labelKey: 'sections.business', key: 'sections.business' },
+                { id: 'referrals', labelKey: 'sections.referrals', key: 'sections.referrals' },
+                { id: 'careers', labelKey: 'sections.careers', key: 'sections.careers' },
+                { id: 'reviews', labelKey: 'sections.reviews', key: 'sections.reviews' },
+                { id: 'info', labelKey: 'sections.info', key: 'sections.info' }
+            ]
+        };
+    </script>
+    <script src="assets/js/i18n/common.js"></script>
+    <script src="assets/js/i18n/home.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/info-modal.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script>
+        (function () {
+            var STUDENT_CODE_REGEX = /^[A-Z]{2}\d{7}$/;
+
+            function t(key, params) {
+                return window.L4E_I18N && window.L4E_I18N.t ? window.L4E_I18N.t(key, params) : key;
+            }
+
+            function getLang() {
+                return window.L4E_I18N && window.L4E_I18N.getLang ? window.L4E_I18N.getLang() : 'en';
+            }
+
+            function syncDynamicLinks() {
+                var cfg = window.L4E_CONFIG || {};
+                var appUrl = cfg.APP_URL || '/app/';
+                var appLinks = document.querySelectorAll('[data-l4e-app-link]');
+                for (var i = 0; i < appLinks.length; i++) {
+                    appLinks[i].setAttribute('href', appUrl);
+                }
+            }
+
+            function bindAppCartButton() {
+                var btn = document.getElementById('home-add-app-btn');
+                if (!btn) return;
+                btn.addEventListener('click', function () {
+                    window.L4E_CATALOG = window.L4E_CATALOG || {};
+                    if (!window.L4E_CATALOG['l4e-app-monthly']) {
+                        window.L4E_CATALOG['l4e-app-monthly'] = {
+                            id: 'l4e-app-monthly',
+                            priceCents: 1900,
+                            name: {
+                                es: 'Acceso Mensual L4EverApp',
+                                en: 'L4EverApp Monthly Access',
+                                fr: 'Accès Mensuel L4EverApp'
+                            }
+                        };
+                    }
+                    if (window.L4E_CART && typeof window.L4E_CART.addItem === 'function') {
+                        window.L4E_CART.addItem('l4e-app-monthly', 1);
+                        if (typeof window.L4E_CART.open === 'function') {
+                            window.L4E_CART.open();
+                        }
+                    } else {
+                        var key = (window.L4E_CONFIG && window.L4E_CONFIG.STORAGE_KEYS && window.L4E_CONFIG.STORAGE_KEYS.cart) || 'l4e_cart';
+                        var list = [];
+                        try { list = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { list = []; }
+                        if (!Array.isArray(list)) list = [];
+                        var found = false;
+                        for (var i = 0; i < list.length; i++) {
+                            if (list[i].id === 'l4e-app-monthly') {
+                                list[i].qty = Math.min(99, (Number(list[i].qty) || 0) + 1);
+                                found = true;
+                                break;
+                            }
+                        }
+                        if (!found) list.push({ id: 'l4e-app-monthly', qty: 1 });
+                        try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) {}
+                        var total = list.reduce(function (sum, item) { return sum + (Number(item.qty) || 0); }, 0);
+                        var badges = document.querySelectorAll('[data-cart-badge]');
+                        for (var b = 0; b < badges.length; b++) badges[b].textContent = String(total);
+                    }
+                });
+            }
+
+            function bindBusinessForm() {
+                var form = document.getElementById('business-inquiry-form');
+                var feedback = document.getElementById('business-form-feedback');
+                if (!form || !feedback) return;
+
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var company = document.getElementById('business-company').value.trim();
+                    var contact = document.getElementById('business-contact').value.trim();
+                    var langSelect = document.getElementById('business-language');
+                    var teamSelect = document.getElementById('business-team-size');
+                    var languageVal = langSelect.value.trim();
+                    var teamVal = teamSelect.value.trim();
+
+                    feedback.classList.remove('hidden', 'bg-red-500/20', 'text-red-200', 'bg-emerald-500/20', 'text-emerald-200');
+
+                    if (!company || !contact || !languageVal || !teamVal) {
+                        feedback.classList.add('bg-red-500/20', 'text-red-200');
+                        feedback.textContent = t('business.errorMissing');
+                        return;
+                    }
+
+                    var languageLabel = langSelect.options[langSelect.selectedIndex].textContent.trim();
+                    var teamLabel = teamSelect.options[teamSelect.selectedIndex].textContent.trim();
+                    var email = (window.L4E_CONFIG && window.L4E_CONFIG.SUPPORT_EMAIL) || 'support@languages4ever.com';
+                    var subject = t('business.mailSubject', { company: company, language: languageLabel });
+                    var body = t('business.mailBody', { company: company, contact: contact, language: languageLabel, teamSize: teamLabel });
+                    var mailtoUrl = 'mailto:' + encodeURIComponent(email) + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+                    feedback.classList.add('bg-emerald-500/20', 'text-emerald-200');
+                    feedback.textContent = t('business.successMsg');
+                    window.location.href = mailtoUrl;
+                    form.reset();
+                });
+            }
+
+            function bindTeacherForm() {
+                var form = document.getElementById('teacher-application-form');
+                var feedback = document.getElementById('teacher-form-feedback');
+                if (!form || !feedback) return;
+
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var name = document.getElementById('teacher-name').value.trim();
+                    var language = document.getElementById('teacher-language').value.trim();
+                    var cvUrl = document.getElementById('teacher-cv-url').value.trim();
+
+                    feedback.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'bg-emerald-50', 'text-emerald-700');
+
+                    if (!name || !language || !cvUrl) {
+                        feedback.classList.add('bg-red-50', 'text-red-700');
+                        feedback.textContent = t('careers.errorMissing');
+                        return;
+                    }
+
+                    var isValidHttps = false;
+                    try {
+                        var parsed = new URL(cvUrl);
+                        isValidHttps = parsed.protocol === 'https:';
+                    } catch (e) {
+                        isValidHttps = false;
+                    }
+
+                    if (!isValidHttps) {
+                        feedback.classList.add('bg-red-50', 'text-red-700');
+                        feedback.textContent = t('careers.errorUrl');
+                        return;
+                    }
+
+                    var email = (window.L4E_CONFIG && window.L4E_CONFIG.SUPPORT_EMAIL) || 'support@languages4ever.com';
+                    var subject = t('careers.mailSubject', { name: name, language: language });
+                    var body = t('careers.mailBody', { name: name, language: language, cvUrl: cvUrl });
+                    var mailtoUrl = 'mailto:' + encodeURIComponent(email) + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+                    feedback.classList.add('bg-emerald-50', 'text-emerald-700');
+                    feedback.textContent = t('careers.successMsg');
+                    window.location.href = mailtoUrl;
+                    form.reset();
+                });
+            }
+
+            function getDefaultReviews() {
+                var data = window.L4E_I18N && window.L4E_I18N.getData ? window.L4E_I18N.getData('reviews.defaults') : null;
+                return Array.isArray(data) ? data : [];
+            }
+
+            function resolveReviewProgramLabel(item) {
+                if (item.programKey) {
+                    var key = 'reviews.programs.' + item.programKey;
+                    var resolved = t(key);
+                    if (resolved && resolved !== key) {
+                        return resolved;
+                    }
+                }
+                return item.program || '';
+            }
+
+            function renderReviews() {
+                var grid = document.getElementById('home-reviews-grid');
+                if (!grid) return;
+                grid.textContent = '';
+
+                var verifiedReviews = getDefaultReviews();
+                verifiedReviews.forEach(function (item) {
+                    var card = document.createElement('article');
+                    card.className = 'p-4 rounded-2xl bg-white border border-slate-200 space-y-2';
+
+                    var top = document.createElement('div');
+                    top.className = 'flex items-center justify-between gap-2';
+
+                    var author = document.createElement('p');
+                    author.className = 'font-display font-bold text-sm text-slate-900';
+                    author.textContent = item.author;
+
+                    var tag = document.createElement('span');
+                    tag.className = 'text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-50 text-brand-700';
+                    tag.textContent = resolveReviewProgramLabel(item);
+
+                    top.appendChild(author);
+                    top.appendChild(tag);
+
+                    var text = document.createElement('p');
+                    text.className = 'text-xs sm:text-sm text-slate-600 leading-relaxed';
+                    text.textContent = item.text;
+
+                    card.appendChild(top);
+                    card.appendChild(text);
+                    grid.appendChild(card);
+                });
+            }
+
+            function hasFirstAndLastName(fullName) {
+                var parts = fullName.trim().split(/\s+/).filter(function (part) {
+                    return part.length >= 2;
+                });
+                return parts.length >= 2;
+            }
+
+            function bindReviewForm() {
+                var form = document.getElementById('home-review-form');
+                var feedback = document.getElementById('review-feedback');
+                var successPanel = document.getElementById('review-success-panel');
+                var writeAnotherBtn = document.getElementById('review-write-another-btn');
+                if (!form || !feedback) return;
+
+                function showError(message) {
+                    feedback.textContent = message;
+                    feedback.classList.remove('hidden');
+                }
+
+                function hideError() {
+                    feedback.textContent = '';
+                    feedback.classList.add('hidden');
+                }
+
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var author = document.getElementById('review-author').value.trim();
+                    var studentCode = document.getElementById('review-student-code').value.trim().toUpperCase();
+                    var programSelect = document.getElementById('review-program');
+                    var programKey = programSelect ? programSelect.value : '';
+                    var text = document.getElementById('review-text').value.trim();
+
+                    hideError();
+
+                    if (!hasFirstAndLastName(author)) {
+                        showError(t('reviews.errorName'));
+                        return;
+                    }
+
+                    if (!STUDENT_CODE_REGEX.test(studentCode)) {
+                        showError(t('reviews.errorCode'));
+                        return;
+                    }
+
+                    if (!text) {
+                        showError(t('reviews.errorComment'));
+                        return;
+                    }
+
+                    var submissionPayload = {
+                        studentCode: studentCode,
+                        programKey: programKey,
+                        text: text,
+                        lang: getLang()
+                    };
+                    window.dispatchEvent(new CustomEvent('l4e:reviewsubmit', { detail: submissionPayload }));
+
+                    form.reset();
+                    if (document.activeElement && typeof document.activeElement.blur === 'function') {
+                        document.activeElement.blur();
+                    }
+                    if (successPanel) {
+                        form.classList.add('hidden');
+                        successPanel.classList.remove('hidden');
+                        window.requestAnimationFrame(function () {
+                            var mainHeader = document.getElementById('main-header');
+                            var headerHeight = mainHeader ? mainHeader.getBoundingClientRect().height : 0;
+                            var targetTop = window.scrollY + successPanel.getBoundingClientRect().top - headerHeight - 16;
+                            window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+                        });
+                    }
+                });
+
+                if (writeAnotherBtn && successPanel) {
+                    writeAnotherBtn.addEventListener('click', function () {
+                        successPanel.classList.add('hidden');
+                        form.classList.remove('hidden');
+                        hideError();
+                        var authorInput = document.getElementById('review-author');
+                        if (authorInput) authorInput.focus();
+                    });
+                }
+            }
+
+            function initHome() {
+                syncDynamicLinks();
+                bindAppCartButton();
+                bindBusinessForm();
+                bindTeacherForm();
+                bindReviewForm();
+                renderReviews();
+            }
+
+            window.addEventListener('l4e:langchange', function () {
+                syncDynamicLinks();
+                renderReviews();
+            });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initHome);
+            } else {
+                initHome();
+            }
+        })();
+    </script>
+</body>
+</html>
